@@ -1,0 +1,25 @@
+[project]
+name = "async-llm-service"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "DevAshish9090", email = "vermaashish9090@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic-settings>=2.16.4",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+async-llm-service = "async_llm_service:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.7",
+]
