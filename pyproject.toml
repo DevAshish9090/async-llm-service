@@ -8,7 +8,6 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
-    "dotenv>=0.9.9",
     "fastapi>=0.168.2",
     "groq>=1.7.0",
     "httpx>=0.29.0",
@@ -32,3 +31,8 @@ build-backend = "uv_build"
 dev = [
     "ruff>=0.17.7",
 ]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+extend-exclude = ["learning"]
