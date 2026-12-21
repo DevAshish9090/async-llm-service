@@ -1,5 +1,6 @@
 import time
 
+
 def bake_cake(cake_name):
     print(f"{cake_name} is going in the oven")
     time.sleep(5)
@@ -13,5 +14,3 @@ start = time.time()
 Cake1 = bake_cake("Ashish")
 Cake2 = bake_cake("Saloni")
 print(f"Total time: {time.time() - start:.0f} seconds")
-
-

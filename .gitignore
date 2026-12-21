@@ -9,3 +9,6 @@ wheels/
 # Virtual environments
 .venv
 .env
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
