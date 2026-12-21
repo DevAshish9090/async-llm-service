@@ -17,7 +17,7 @@ async def stream(prompt: str):
     llm_stream = await client.chat.completions.create(
         model="openai/gpt-oss-20b",
         messages=[{"role": "user", "content": prompt}],
-        stream=True,
+        stream=True,  #response in chunks 
     )
 
     async def token_gen():

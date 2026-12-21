@@ -6,7 +6,7 @@ import httpx
 
 async def main():
 
-    async with httpx.AsyncClient() as client:
+    async with httpx.AsyncClient() as client: #httpx.AsyncClient() allows you to send HTTP requests asynchronously.
 
         results = await asyncio.gather(
             client.get("https://httpbin.org/delay/2"),

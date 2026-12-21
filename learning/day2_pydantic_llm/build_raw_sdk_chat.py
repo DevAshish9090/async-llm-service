@@ -30,7 +30,7 @@ async def main():
     )
 
     # print(response.choices[0].message.content)
-    # print(response.usage)
+    print(response.usage)
     print(messages)  #[Message(role='user', content='Who is Virat Kohli?')] - pydantic obj
 
 
