@@ -22,7 +22,7 @@ COPY --from=builder /app/.venv /app/.venv
 ENV PATH="/app/.venv/bin:$PATH"
 
 # Only the service file, not the tests
-COPY learning/day5_testing/final_app.py ./learning/day5_testing/
+COPY src ./src
 
 # Run as a normal user instead of root
 RUN useradd --no-create-home appuser
@@ -30,4 +30,4 @@ USER appuser
 
 EXPOSE 8000
 
-CMD ["uvicorn", "final_app:app", "--app-dir", "learning/day5_testing", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["uvicorn", "async_llm_service.main:app", "--app-dir", "src", "--host", "0.0.0.0", "--port", "8000"]

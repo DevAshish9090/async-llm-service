@@ -3,7 +3,7 @@ from unittest.mock import AsyncMock, Mock
 from fastapi.testclient import TestClient
 from groq import APITimeoutError, RateLimitError
 
-from final_app import BACKUP_MODEL, MODEL, app, get_llm_client
+from async_llm_service.main import BACKUP_MODEL, MODEL, app, get_llm_client
 
 client = TestClient(app)
 
