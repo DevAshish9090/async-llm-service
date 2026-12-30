@@ -79,6 +79,10 @@ async def call_with_backup(llm, message):
     except RETRYABLE:
         return await call_llm(llm, BACKUP_MODEL, message)
 
+    
+@app.get("/health")
+async def health():
+    return {"status": "ok"}
 
 @app.post("/extract", response_model=Extraction)
 async def extract(data: MyApi, llm=Depends(get_llm_client)):
